@@ -1,0 +1,61 @@
+{
+  "doc": {
+    "payload": {
+      "version": 1,
+      "issuer": "Banco Azul (teste)",
+      "issuedAt": "2026-12-04T19:37:15.049Z",
+      "expiresAt": "2027-03-31T23:59:59.000Z",
+      "entries": [
+        {
+          "type": "domain",
+          "value": "bancoazul-demo.github.io",
+          "label": "Site oficial",
+          "status": "active",
+          "since": "2026-12-04T19:37:15.049Z",
+          "includeSubdomains": true
+        },
+        {
+          "type": "domain",
+          "value": "bancoazul.example",
+          "label": "Site oficial",
+          "status": "active",
+          "since": "2026-12-04T19:37:15.049Z",
+          "includeSubdomains": true
+        },
+        {
+          "type": "wallet",
+          "value": "0x8ba1f109551bd432803012645ac136ddd64dba72",
+          "label": "Carteira oficial",
+          "status": "active",
+          "since": "2026-12-04T19:37:15.049Z"
+        },
+        {
+          "type": "profile",
+          "value": "instagram:@bancoazul",
+          "label": "Perfil oficial (instagram)",
+          "status": "active",
+          "since": "2026-12-04T19:37:15.049Z"
+        },
+        {
+          "type": "domain",
+          "value": "premios-bancoazul.example",
+          "label": "Golpe denunciado",
+          "status": "golpe",
+          "since": "2026-12-04T19:37:15.049Z",
+          "includeSubdomains": true
+        },
+        {
+          "type": "profile",
+          "value": "instagram:@bancoazul.sorteios",
+          "label": "Golpe denunciado",
+          "status": "golpe",
+          "since": "2026-12-04T19:37:15.049Z"
+        }
+      ],
+      "artigo": "o"
+    },
+    "signature": "tXDvA6+px+QvkNEDlXp9iLmTpiFHyJ/xgDH7qKhbbFHcYJXhpiPfg7nAvSXZiOdLJSslR1O5DsqZ9hcUepPpBw==",
+    "keyId": "chave-da-empresa"
+  },
+  "chavePublica": "ncrDHOEheCJmsy4J+5mMTvT3RyxhH2VsDA1VjTz+jeE="
+}

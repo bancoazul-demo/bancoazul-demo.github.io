@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Banco Azul · site oficial (demonstração)</title>
+<meta name="description" content="Banco Azul: empresa fictícia da demonstração do projeto É oficial? (Hacklab Glina 2026)." />
+<style>
+  :root { --azul: #1f4fa0; --azul-escuro: #173d7d; --tinta: #1f2328; --suave: #59636e; --linha: #d0d7de; --fundo: #f4f7fc; --painel: #ffffff; --aviso: #fff8c5; --aviso-borda: #d4a72c; }
+  @media (prefers-color-scheme: dark) { :root { --azul: #4f7fd0; --azul-escuro: #3f6ab5; --tinta: #e6edf3; --suave: #9198a1; --linha: #30363d; --fundo: #0d1117; --painel: #151b23; --aviso: #2b2111; --aviso-borda: #9e6a03; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--tinta); background: var(--fundo); }
+  .demo { background: var(--aviso); border-bottom: 1px solid var(--aviso-borda); padding: 8px 16px; font-size: 14px; text-align: center; }
+  header { background: var(--azul); color: #fff; padding: 16px; }
+  header .marca { max-width: 960px; margin: 0 auto; font-size: 22px; font-weight: 800; letter-spacing: .02em; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 30px; margin: 8px 0 8px; }
+  h2 { font-size: 20px; margin: 0 0 8px; }
+  .lead { color: var(--suave); font-size: 18px; margin: 0 0 24px; }
+  .grade { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .cartao { background: var(--painel); border: 1px solid var(--linha); border-radius: 12px; padding: 18px; }
+  .cartao ul { margin: 0; padding-left: 18px; }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: 14px; overflow-wrap: anywhere; }
+  .botao { display: inline-block; background: var(--azul); color: #fff; text-decoration: none; font-weight: 700; padding: 11px 20px; border-radius: 8px; margin: 6px 0; }
+  .botao:hover { background: var(--azul-escuro); }
+  .botao:focus-visible, a:focus-visible { outline: 3px solid var(--tinta); outline-offset: 2px; }
+  .impressao { font-size: 18px; font-weight: 700; letter-spacing: .05em; }
+  .passos li { margin-bottom: 6px; }
+  footer { max-width: 960px; margin: 0 auto; padding: 0 16px 32px; color: var(--suave); font-size: 14px; }
+  a { color: var(--azul); }
+</style>
+</head>
+<body>
+<div class="demo" role="note"><strong>Demonstração.</strong> O Banco Azul é uma empresa fictícia, usada para mostrar o projeto <a href="https://gabrielmorass.github.io/mineirinhos/">É oficial?</a> (Hacklab Glina 2026). Não há banco, conta nem atendimento de verdade.</div>
+<header><div class="marca">Banco Azul</div></header>
+<main>
+  <h1>Este é o site oficial do Banco Azul.</h1>
+  <p class="lead">Golpistas criam sites parecidos com este. Por isso publicamos aqui, assinada, a lista do que é nosso: com a extensão <strong>É oficial?</strong>, você confere qualquer site, e-mail, perfil ou carteira contra ela.</p>
+
+  <div class="grade">
+    <section class="cartao">
+      <h2>O que é nosso</h2>
+      <ul>
+        <li>Site: <code>bancoazul-demo.github.io</code></li>
+        <li>E-mails: <code>@bancoazul.example</code></li>
+        <li>Instagram: <code>instagram.com/bancoazul</code></li>
+        <li>Carteira de depósito: <code>0x8ba1f109551bd432803012645ac136ddd64dba72</code></li>
+      </ul>
+    </section>
+    <section class="cartao">
+      <h2>Golpes que já denunciamos</h2>
+      <ul>
+        <li><code>premios-bancoazul.example</code></li>
+        <li><code>instagram.com/bancoazul.sorteios</code></li>
+      </ul>
+      <p>O Banco Azul nunca pede senha, código, Pix ou dados por e-mail ou mensagem.</p>
+    </section>
+  </div>
+
+  <section class="cartao" style="margin-top:16px">
+    <h2>Adicione o Banco Azul à sua extensão</h2>
+    <p>Com a extensão <strong>É oficial?</strong> instalada (<a href="https://gabrielmorass.github.io/mineirinhos/#extensao">como instalar</a>):</p>
+    <ol class="passos">
+      <li><strong>Pelo nosso site (o jeito mais seguro):</strong> clique no ícone da extensão → <em>Adicionar empresa</em> → digite <code>bancoazul-demo.github.io</code> → <em>Buscar no site</em>. A extensão lê a configuração que publicamos em <code>/.well-known/e-oficial.json</code> e passa a atualizá-la sozinha.</li>
+      <li><strong>Ou pelo link:</strong> <a class="botao" href="https://gabrielmorass.github.io/mineirinhos/#config=eyJkb2MiOnsicGF5bG9hZCI6eyJ2ZXJzaW9uIjoxLCJpc3N1ZXIiOiJCYW5jbyBBenVsICh0ZXN0ZSkiLCJpc3N1ZWRBdCI6IjIwMjYtMTItMDRUMTk6Mzc6MTUuMDQ5WiIsImV4cGlyZXNBdCI6IjIwMjctMDMtMzFUMjM6NTk6NTkuMDAwWiIsImVudHJpZXMiOlt7InR5cGUiOiJkb21haW4iLCJ2YWx1ZSI6ImJhbmNvYXp1bC1kZW1vLmdpdGh1Yi5pbyIsImxhYmVsIjoiU2l0ZSBvZmljaWFsIiwic3RhdHVzIjoiYWN0aXZlIiwic2luY2UiOiIyMDI2LTEyLTA0VDE5OjM3OjE1LjA0OVoiLCJpbmNsdWRlU3ViZG9tYWlucyI6dHJ1ZX0seyJ0eXBlIjoiZG9tYWluIiwidmFsdWUiOiJiYW5jb2F6dWwuZXhhbXBsZSIsImxhYmVsIjoiU2l0ZSBvZmljaWFsIiwic3RhdHVzIjoiYWN0aXZlIiwic2luY2UiOiIyMDI2LTEyLTA0VDE5OjM3OjE1LjA0OVoiLCJpbmNsdWRlU3ViZG9tYWlucyI6dHJ1ZX0seyJ0eXBlIjoid2FsbGV0IiwidmFsdWUiOiIweDhiYTFmMTA5NTUxYmQ0MzI4MDMwMTI2NDVhYzEzNmRkZDY0ZGJhNzIiLCJsYWJlbCI6IkNhcnRlaXJhIG9maWNpYWwiLCJzdGF0dXMiOiJhY3RpdmUiLCJzaW5jZSI6IjIwMjYtMTItMDRUMTk6Mzc6MTUuMDQ5WiJ9LHsidHlwZSI6InByb2ZpbGUiLCJ2YWx1ZSI6Imluc3RhZ3JhbTpAYmFuY29henVsIiwibGFiZWwiOiJQZXJmaWwgb2ZpY2lhbCAoaW5zdGFncmFtKSIsInN0YXR1cyI6ImFjdGl2ZSIsInNpbmNlIjoiMjAyNi0xMi0wNFQxOTozNzoxNS4wNDlaIn0seyJ0eXBlIjoiZG9tYWluIiwidmFsdWUiOiJwcmVtaW9zLWJhbmNvYXp1bC5leGFtcGxlIiwibGFiZWwiOiJHb2xwZSBkZW51bmNpYWRvIiwic3RhdHVzIjoiZ29scGUiLCJzaW5jZSI6IjIwMjYtMTItMDRUMTk6Mzc6MTUuMDQ5WiIsImluY2x1ZGVTdWJkb21haW5zIjp0cnVlfSx7InR5cGUiOiJwcm9maWxlIiwidmFsdWUiOiJpbnN0YWdyYW06QGJhbmNvYXp1bC5zb3J0ZWlvcyIsImxhYmVsIjoiR29scGUgZGVudW5jaWFkbyIsInN0YXR1cyI6ImdvbHBlIiwic2luY2UiOiIyMDI2LTEyLTA0VDE5OjM3OjE1LjA0OVoifV0sImFydGlnbyI6Im8ifSwic2lnbmF0dXJlIjoidFhEdkE2K3B4K1F2a05FRGxYcDlpTG1UcGlGSHlKL3hnREg3cUtoYmJGSGNZSlhocGlQZmc3bkF2U1haaU9kTEpTc2xSMU81RHNxWjloY1VlcFBwQnc9PSIsImtleUlkIjoiY2hhdmUtZGEtZW1wcmVzYSJ9LCJjaGF2ZVB1YmxpY2EiOiJuY3JESE9FaGVDSm1zeTRKKzVtTVR2VDNSeXhoSDJWc0RBMVZqVHoramVFPSJ9">Abrir a configuração do Banco Azul</a></li>
+    </ol>
+    <p>Confira a impressão digital da nossa chave antes de aceitar:</p>
+    <p class="impressao">5DAB 6C12 56D2 AB26</p>
+  </section>
+</main>
+<footer>Banco Azul · empresa fictícia de demonstração · configuração válida até 31/03/2027</footer>
+</body>
+</html>
